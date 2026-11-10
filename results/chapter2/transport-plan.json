@@ -1,0 +1,18 @@
+{
+  "numbers": {
+    "drawn_order": 1.089024297351782,
+    "best": 0.5113338043751269
+  },
+  "config": {
+    "points": 8
+  },
+  "seed": 3,
+  "script": "chapter2/transport_plan.py",
+  "environment": {
+    "python": "3.14.6",
+    "torch": "2.13.0+cu130",
+    "numpy": "2.5.2",
+    "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "date": "2026-12-23T17:33:29+00:00"
+  }
+}
